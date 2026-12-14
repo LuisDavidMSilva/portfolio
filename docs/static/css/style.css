@@ -139,6 +139,30 @@ h2::after {
     gap: 2rem;
 }
 
+.certificados-subsecao {
+    margin-top: 3.5rem;
+    margin-bottom: 0;
+}
+
+.certificados-subsecao > h3 {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    display: inline-block;
+}
+
+.certificados-subsecao > h3::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 45px;
+    height: 3px;
+    background: var(--accent);
+    border-radius: 2px;
+}
+
 .project-card, .certificado-card {
     background-color: var(--bg-card);
     border: 1px solid var(--border);
